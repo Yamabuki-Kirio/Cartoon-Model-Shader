@@ -73,3 +73,9 @@ uvicorn src.server.app:app --host 127.0.0.1 --port 8765
 
 - [技术设计](docs/技术设计.md)
 - [安全检查](docs/安全检查.md)
+
+## 许可证
+
+[MIT + NO CLAUDE（MITNC-1.0）](LICENSE)
+
+本许可仅适用于 Yamabuki-Kirio 有权授权的原创代码。第三方代码、素材、模型及其他贡献者的内容仍按各自原有条款处理。
